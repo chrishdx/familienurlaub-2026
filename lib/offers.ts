@@ -1,5 +1,4 @@
-import fs from "node:fs";
-import path from "node:path";
+import researchMarkdown from "../data/research.md?raw";
 
 export type Offer = {
   id: string;
@@ -117,10 +116,7 @@ export function canonicalHotelName(name: string) {
 }
 
 export function getOffers(): Offer[] {
-  const source = fs.readFileSync(
-    path.join(process.cwd(), "data", "research.md"),
-    "utf8",
-  );
+  const source = researchMarkdown;
   const parsed: Offer[] = [];
   let section: Section | null = null;
 
