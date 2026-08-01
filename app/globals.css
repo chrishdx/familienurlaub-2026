@@ -313,6 +313,55 @@ summary:focus-visible {
   color: var(--teal);
 }
 
+.portal-check {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.8fr) 1.4fr;
+  gap: 48px;
+  align-items: center;
+  margin-bottom: 48px;
+  padding: 30px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: white;
+}
+
+.portal-check h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+}
+
+.portal-check p:last-child {
+  margin: 15px 0 0;
+  color: var(--ink-soft);
+}
+
+.portal-check__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.portal-check__list span {
+  padding: 8px 11px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.portal-check__list .has-hit {
+  background: var(--teal-pale);
+  color: var(--teal-dark);
+}
+
+.portal-check__list .was-checked {
+  background: #f2f3f5;
+  color: #68736f;
+}
+
 .explorer {
   padding-block: 48px 90px;
 }
@@ -486,7 +535,8 @@ summary:focus-visible {
 
 .rank,
 .country,
-.transfer-badge {
+.transfer-badge,
+.portal-badge {
   display: inline-flex;
   align-items: center;
   min-height: 26px;
@@ -509,6 +559,12 @@ summary:focus-visible {
 .transfer-badge {
   background: var(--sand);
   color: #7d571d;
+}
+
+.portal-badge {
+  margin-left: auto;
+  background: #eef1f8;
+  color: #485776;
 }
 
 .offer-card__heading {
@@ -636,6 +692,26 @@ summary:focus-visible {
   border-left: 3px solid #e7bf83;
   color: #74552a;
   font-size: 0.76rem;
+}
+
+.checks {
+  display: grid;
+  gap: 7px;
+  margin-top: 14px;
+  padding: 13px;
+  border: 1px solid #dce8e4;
+  border-radius: 11px;
+  background: #fbfdfc;
+}
+
+.checks p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.76rem;
+}
+
+.checks strong {
+  color: var(--ink);
 }
 
 .offer-actions {
@@ -778,6 +854,10 @@ footer {
 
   .top-picks__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .portal-check {
+    grid-template-columns: 1fr;
   }
 
   .filters-grid {
